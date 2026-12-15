@@ -1,6 +1,6 @@
 cask "agent-island" do
-  version "1.0.2"
-  sha256 "4437e7b275e4f4fe8b74dd15057e7efc7fe66ba22e6bda39fe5ece810b0f1c4f"
+  version "1.1.0"
+  sha256 "a9274fd8ec2cb3b1c29cc00feff193c3ead0999e5ab3e8693517d85ade77fdf3"
 
   url "https://github.com/alecrdan/homebrew-tap/releases/download/agent-island-v#{version}/AgentIsland-#{version}.zip"
   name "Agent Island"
